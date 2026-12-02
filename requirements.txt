@@ -1,0 +1,4 @@
+psutil
+mss
+Pillow
+pynput
