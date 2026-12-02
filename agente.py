@@ -298,6 +298,8 @@ class Aviso:
         while not self.fila.empty():
             self.fila.get()()
         if self.controlado:
+            # se alguem minimizar a janela durante a sessao, ela volta
+            self.root.deiconify()
             self.root.lift()
         self.root.after(100, self._bombear)
 
