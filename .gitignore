@@ -1,0 +1,10 @@
+# chave privada do agente: nunca versionar
+*.key
+# certificado gerado localmente (cada maquina gera o seu)
+*.crt
+# logs de execucao
+*.log
+# python
+__pycache__/
+*.pyc
+*.part
